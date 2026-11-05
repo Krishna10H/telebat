@@ -41,15 +41,18 @@ Obscura Cyber
 /help                    this list
 /id                      your chat id and user id
 /status                  host, cwd, admin, uptime
+
 /smb help                full SMB command reference
 /smb on                  enable SMB, firewall, share, auto-scan
 /smb devices             list connected devices
 /smb bsod all            BSOD every connected device
 /smb td all <name>       destroy a process tree on every device
+
 /pwd                     show current directory
 /cd <path>               change directory
 /ls [path]               list directory
 /tree [path]             shallow tree view
+
 /read <path> [start] [count]   read lines
 /tail <path> [n]               last n lines
 /dl <path>                     download whole file
@@ -59,10 +62,12 @@ Obscura Cyber
 /edit <path> "<old>" "<new>"   replace in file
 /find <pattern> [path]         search file contents
 /stat <path>                   size, times, hash
+
 /mkdir <path>            create directory
 /cp <src> <dst>          copy
 /mv <src> <dst>          move
 /rm <path>               delete
+
 /td <name|pid>           destroy process and every child
 /procs                   top 25 processes
 /kill <name|pid>         flat taskkill
@@ -70,13 +75,17 @@ Obscura Cyber
 /ip                      ipconfig /all
 /whoami                  whoami /all
 /log                     recent log
+
 /shot                    screenshot
 /wall <path>             set wallpaper
 /msg <text>              popup box
 /clip                    read clipboard
+
 /lock                    lock workstation
 /sleep                   suspend
 /abort                   cancel pending shutdown
 /exit                    stop the agent
+
 Anything that is not a slash command runs in cmd.
 Follow obscura_cyber
+
